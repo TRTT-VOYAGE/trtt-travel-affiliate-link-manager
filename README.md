@@ -1,4 +1,4 @@
-# trtt-travel-affiliate-link-manager
+# TRTT Travel Affiliate Link Manager
 
 **TRTT Voyage · Original Project Workspace**
 
